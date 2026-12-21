@@ -127,7 +127,7 @@ function choose(i){
    if(step>=rounds.length){$('gameCard').classList.add('hidden');$('finalCard').classList.remove('hidden');
      burst(60,true);setTimeout(()=>burst(40,true),700);window.scrollTo({top:0,behavior:'smooth'});}
    else showRound();
- },1650);
+ },3800);
 }
 function start(){step=0;$('startCard').classList.add('hidden');$('finalCard').classList.add('hidden');
  $('gameCard').classList.remove('hidden');burst(18);showRound();}
