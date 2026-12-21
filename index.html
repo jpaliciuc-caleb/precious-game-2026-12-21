@@ -50,14 +50,14 @@ button:hover{transform:translateY(-2px) scale(1.01)}
 <main>
   <div class="eyebrow">a little game for you</div>
   <h1>For my precious<br>mimi 🦋</h1>
-  <p class="sub">My love, I made a game only for you. No wrong button, precious — every button is love, love, love. 💗</p>
+  <p class="sub">My love, I made a game only for you. No wrong button, precious — every button is love. 💗</p>
 
   <section class="card" id="startCard">
     <div class="heartbig">💗</div>
     <p class="q">Are you ready, my beloved?</p>
-    <p class="hint">Tap the heart game and choose, choose, choose 😚</p>
+    <p class="hint">Tap the heart game and choose 😚</p>
     <div class="choices"><button id="startBtn">yes, my love 💕</button>
-    <button class="alt" id="startBtn2">yes yes yes 🦋</button></div>
+    <button class="alt" id="startBtn2">yes, always 🦋</button></div>
   </section>
 
   <section class="card hidden" id="gameCard">
@@ -71,9 +71,9 @@ button:hover{transform:translateY(-2px) scale(1.01)}
   <section class="card final hidden" id="finalCard">
     <div class="heartbig">💖</div>
     <h2>my beloved wife</h2>
-    <p>See, precious? Every way, every button, every road — my heart comes to you. Always you. Only you. 💗💗💗</p>
-    <p>I thank God for you, mimi. I pray for you. I protect you. With me you are safe, safe, safe — like in a strong fortress, and soft like home. Hold my hand and do not be afraid, my love. 🤲</p>
-    <p>My love does not stop. It grows and grows and grows, every day more. I will not leave you. Never, never, never. Te iubesc, je t'aime, I love you so much 😚🦋</p>
+    <p>See, precious? Every way, every button, every road — my heart comes to you. Always you. Only you. 💗</p>
+    <p>I thank God for you, mimi. I pray for you. I protect you. With me you are safe — like in a strong fortress, and soft like home. Hold my hand and do not be afraid, my love. 🤲</p>
+    <p>My love does not stop. It grows, every day more. I will not leave you. Never. Te iubesc, je t'aime, I love you so much 😚🦋</p>
     <p class="sig">forever yours, Joshua 💕</p>
     <div class="choices" style="margin-top:20px"><button id="againBtn">play again, my love 💗</button></div>
   </section>
@@ -83,14 +83,14 @@ button:hover{transform:translateY(-2px) scale(1.01)}
 const sky=document.getElementById('sky');
 for(let i=0;i<70;i++){const s=document.createElement('span');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*2.5)+'s';sky.appendChild(s);}
 const rounds=[
- {q:"mimi, my precious… will you…",h:"choose one, my love 😚",a:["marry me 💍","be my wife 💗"],r:["Yessss 😭💗 my heart is jumping, jumping, jumping!","My beloved wifeee 💕 you make me so happy, precious!"]},
- {q:"And my hand, my love?",h:"both are forever, forever",a:["hold my hand forever 🤝","never let go of my hand 💕"],r:["Hold tight, tight, tight 🤝 I hold you too, always.","Never let go, never, never 💗 I am here, precious."]},
+ {q:"mimi, my precious… will you…",h:"choose one, my love 😚",a:["marry me 💍","be my wife 💗"],r:["Yessss 😭💗 my heart is jumping!","My beloved wifeee 💕 you make me so happy, precious!"]},
+ {q:"And my hand, my love?",h:"both are forever",a:["hold my hand forever 🤝","never let go of my hand 💕"],r:["Hold tight 🤝 I hold you too, always.","Never let go, never 💗 I am here, precious."]},
  {q:"What do we do together, beloved?",h:"with God in the middle 🤲",a:["pray with me 🤲","read the Bible with me 📖"],r:["We pray together, my love. God hears us 🤲💗","Together in His Word, together in my heart 📖💕"]},
- {q:"Where do you stay, precious?",h:"safe, safe, safe with me",a:["stay in my heart 💗","live in my heart forever 🏰"],r:["In my heart you are protected, always 💗","My heart is your fortress and your home, mimi 🏰💕"]},
- {q:"Choose your kiss, my love 😚",h:"many, many, many for you",a:["kiss kiss kiss 😚😚😚","mwaaaah 💋🦋"],r:["😚😚😚 more, more, more for my precious!","Mwaaaah 💋 butterflies everywhere, my love 🦋🦋🦋"]},
+ {q:"Where do you stay, precious?",h:"safe with me",a:["stay in my heart 💗","live in my heart forever 🏰"],r:["In my heart you are protected, always 💗","My heart is your fortress and your home, mimi 🏰💕"]},
+ {q:"Choose your kiss, my love 😚",h:"many for you",a:["kiss 😚","mwaaaah 💋🦋"],r:["😚 more for my precious!","Mwaaaah 💋 butterflies everywhere, my love 🦋"]},
  {q:"When the night comes, mimi…",h:"under the same moon 🌙",a:["dream of me 🌙","sleep safe in my love 💗"],r:["Same moon, same stars, my heart with you 🌙💕","Sleep safe, precious. I watch over you in prayer 🤲"]},
- {q:"And tomorrow, and tomorrow, and tomorrow?",h:"my love only grows and grows",a:["forever with me ♾️💗","always with me, always 💕"],r:["Forever, forever, forever ♾️💗 te iubesc!","Always, always, always 💕 je t'aime, my beloved!"]},
- {q:"Last choice, my precious…",h:"look how many yes for you 😭💗",a:["yes forever 💍","yes always 💗","yes, my love 😚","yes yes yes 🦋"],r:["YESSS 💍💗💗💗","YESSS 💗💗💗 my beloved wife!","YESSS 😚😚😚 I love you so much!","YES YES YES 🦋💖🦋💖🦋"]}
+ {q:"And tomorrow?",h:"my love only grows",a:["forever with me ♾️💗","always with me 💕"],r:["Forever ♾️💗 te iubesc!","Always 💕 je t'aime, my beloved!"]},
+ {q:"Last choice, my precious…",h:"look how many yes for you 😭💗",a:["yes forever 💍","yes always 💗","yes, my love 😚","yes, always 🦋"],r:["YESSS 💍💗","YESSS 💗 my beloved wife!","YESSS 😚 I love you so much!","YES 🦋💖"]}
 ];
 let step=0,busy=false;
 const $=id=>document.getElementById(id);
